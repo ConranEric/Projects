@@ -1,0 +1,23 @@
+FeatureScript {{FSC_VERSION}};
+import(path : "onshape/std/geometry.fs", version : "{{FSC_VERSION}}.0");
+
+// =====================================================================
+// frcgen.fs — Yet Another FRC Mechanism CAD Generator
+//
+// Build version : {{BUILD_VERSION}}
+// Built         : {{BUILD_DATE}}
+// Features      : {{FEATURE_COUNT}}
+//   {{FEATURE_LIST}}
+//
+// A self-contained, offline-built FeatureScript library of parametric FRC
+// mechanism generators. Paste this entire file into an Onshape Feature
+// Studio (Insert > New Feature Studio, replace boilerplate), then add the
+// custom features from this document's Part Studios.
+//
+// Every mechanism is ONE editable custom feature whose parameter dialog
+// drives full regeneration. All geometry is computed deterministically
+// from dialog values at regeneration time.
+//
+// License: MIT — see repository NOTICE.md for OSS attributions.
+// COTS dimensions are convenience data; verify against vendor datasheets.
+// =====================================================================

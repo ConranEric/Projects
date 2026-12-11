@@ -1,0 +1,41 @@
+{
+  "$comment": "Common FRC radial ball bearings. Inches. Compiled from vendor datasheets. VERIFY BEFORE MACHINING.",
+  "bearings": {
+    "fr8": {
+      "displayName": "FR8 (1/4 bore)",
+      "boreIn": 0.25,
+      "odIn": 0.875,
+      "widthIn": 0.28125
+    },
+    "r8": {
+      "displayName": "R8 (1/2 bore)",
+      "boreIn": 0.5,
+      "odIn": 1.125,
+      "widthIn": 0.3125
+    },
+    "bearing_1616": {
+      "displayName": "1616 (1/2 bore)",
+      "boreIn": 0.5,
+      "odIn": 1.0,
+      "widthIn": 0.5
+    },
+    "bearing_1621": {
+      "displayName": "1621 (1/2 bore)",
+      "boreIn": 0.5,
+      "odIn": 1.125,
+      "widthIn": 0.6875
+    },
+    "bearing_163110": {
+      "displayName": "163110 (5/8 bore)",
+      "boreIn": 0.625,
+      "odIn": 1.375,
+      "widthIn": 0.46875
+    },
+    "bearing_1719": {
+      "displayName": "1719 (3/4 bore)",
+      "boreIn": 0.75,
+      "odIn": 1.1875,
+      "widthIn": 0.5625
+    }
+  }
+}

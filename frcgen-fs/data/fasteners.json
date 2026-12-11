@@ -1,0 +1,35 @@
+{
+  "$comment": "Common FRC fasteners: close-fit clearance drill diameters and SHCS head dimensions for counterbores. Inches. VERIFY BEFORE MACHINING.",
+  "fasteners": {
+    "m3": {
+      "displayName": "M3 x 0.5",
+      "clearanceDiaIn": 0.128,
+      "headDiaIn": 0.217,
+      "headHeightIn": 0.118
+    },
+    "sae_8_32": {
+      "displayName": "#8-32",
+      "clearanceDiaIn": 0.17,
+      "headDiaIn": 0.14,
+      "headHeightIn": 0.128
+    },
+    "sae_10_32": {
+      "displayName": "#10-32",
+      "clearanceDiaIn": 0.196,
+      "headDiaIn": 0.164,
+      "headHeightIn": 0.161
+    },
+    "sae_1_4_20": {
+      "displayName": "1/4-20",
+      "clearanceDiaIn": 0.266,
+      "headDiaIn": 0.375,
+      "headHeightIn": 0.25
+    },
+    "m5": {
+      "displayName": "M5 x 0.8",
+      "clearanceDiaIn": 0.205,
+      "headDiaIn": 0.335,
+      "headHeightIn": 0.197
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$comment": "Common FRC square/rect tubing stock (2024+ wall convention). Inches. VERIFY BEFORE MACHINING.",
+  "tubing": {
+    "sq_1x1_16": { "displayName": "1x1 x 1/16 wall", "widthIn": 1.0, "heightIn": 1.0, "wallIn": 0.0625 },
+    "sq_1x1_8": { "displayName": "1x1 x 1/8 wall", "widthIn": 1.0, "heightIn": 1.0, "wallIn": 0.125 },
+    "sq_1x2_16": { "displayName": "1x2 x 1/16 wall", "widthIn": 1.0, "heightIn": 2.0, "wallIn": 0.0625 },
+    "sq_1x2_8": { "displayName": "1x2 x 1/8 wall", "widthIn": 1.0, "heightIn": 2.0, "wallIn": 0.125 },
+    "sq_1.5x1.5_8": { "displayName": "1.5x1.5 x 1/8 wall", "widthIn": 1.5, "heightIn": 1.5, "wallIn": 0.125 },
+    "sq_2x1_16": { "displayName": "2x1 x 1/16 wall", "widthIn": 2.0, "heightIn": 1.0, "wallIn": 0.0625 },
+    "sq_2x1_8": { "displayName": "2x1 x 1/8 wall", "widthIn": 2.0, "heightIn": 1.0, "wallIn": 0.125 },
+    "sq_2x2_16": { "displayName": "2x2 x 1/16 wall", "widthIn": 2.0, "heightIn": 2.0, "wallIn": 0.0625 },
+    "sq_2x2_8": { "displayName": "2x2 x 1/8 wall", "widthIn": 2.0, "heightIn": 2.0, "wallIn": 0.125 }
+  }
+}
